@@ -8,7 +8,7 @@ import type {
 export const SUBJECT_PROFILE = {
   fullName: 'MOHAMMED ABUBAKAR NABEEL',
   statement: "You've found the right person.",
-  portraitSrc: '/assets/aistudio/DA_08edb5ed.jpg',
+  portraitSrc: `${import.meta.env.BASE_URL}assets/aistudio/DA_08edb5ed.jpg`,
   portraitAlt: 'Silhouette portrait of Mohammed Abubakar Nabeel with identity concealed',
   boardBanner: 'WANTED',
   centralRole: 'DATA ANALYST',
